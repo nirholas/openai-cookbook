@@ -14,5 +14,10 @@
   "devDependencies": {
     "@types/node": "^24",
     "typescript": "^5.9"
+  },
+  "overrides": {
+    "@vercel/queue": {
+      "minimatch": "^11.0.12"
+    }
   }
 }
