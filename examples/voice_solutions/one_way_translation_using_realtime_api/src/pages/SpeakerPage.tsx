@@ -7,7 +7,7 @@ import { WavRecorder } from '../lib/wavtools/index.js';
 import './Styles.scss';
 import { io, Socket } from 'socket.io-client';
 
-export const OPENAI_API_KEY = process.env.REACT_APP_OPENAI_API_KEY;
+export const OPENAI_API_KEY = import.meta.env.REACT_APP_OPENAI_API_KEY;
 
 export const DEFAULT_REALTIME_MODEL = "gpt-4o-realtime-preview-2024-12-17";
 export const DEFAULT_REALTIME_VOICE = "coral";

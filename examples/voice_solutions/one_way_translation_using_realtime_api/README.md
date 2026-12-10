@@ -26,7 +26,7 @@ This project demonstrates how to use the [OpenAI Realtime API](https://platform.
 
 4. **Install dependencies:**
 
-   Navigate to the project directory and run:
+   The app is built with Vite and needs Node.js 20.19 or newer. Navigate to the project directory and run:
 
    ```bash
    npm install
