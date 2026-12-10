@@ -5,18 +5,19 @@ description = "OpenAI Agents SDK sample using Amazon Bedrock with AWS-default tr
 license = "MIT"
 requires-python = ">=3.10"
 dependencies = [
-  "aws-opentelemetry-distro==0.18.0",
+  "aws-opentelemetry-distro==0.24.0",
   "bedrock-agentcore==1.21.0",
   "boto3==1.43.70",
   "botocore[crt]==1.43.70",
   "openai-agents==0.17.4",
+  "opentelemetry-instrumentation-openai-agents-v2==0.1.0",
   "pydantic==2.13.4",
 ]
 
 [project.optional-dependencies]
 dev = [
   "ipykernel==7.3.0",
-  "jupyterlab==4.6.2",
+  "jupyterlab==4.6.7",
   "nbconvert==7.17.1",
   "nbformat==5.10.4",
   "pip-audit==2.10.1",
