@@ -4,6 +4,10 @@
   "devDependencies": {
     "@openai/codex": "^0.144.0",
     "@openai/codex-sdk": "^0.144.0",
-    "promptfoo": "^0.121.17"
+    "promptfoo": "^0.127.0"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2",
+    "ws": "8.23.2"
   }
 }
